@@ -1,0 +1,23 @@
+# Бинарники
+bot
+lottery-bot
+*.exe
+
+# Файлы окружения
+.env
+.env.local
+
+# Логи
+*.log
+
+# Базы данных
+*.db
+*.sqlite
+
+# IDE файлы
+.vscode/
+.idea/
+
+# Временные файлы
+tmp/
+temp/
